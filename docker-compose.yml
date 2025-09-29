@@ -1,0 +1,10 @@
+version: "3.8"
+
+services:
+  omnicode:
+    build: .
+    ports:
+      - "3456:3456"
+    volumes:
+      - ~/.omnicode:/root/.omnicode
+    restart: unless-stopped
